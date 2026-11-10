@@ -2,20 +2,20 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2025-05-28T07:34:29Z",
+    "created": "2026-11-10T02:38:34Z",
     "creators": [
       "Organization: NXP"
     ],
-    "licenseListVersion": "3.20"
+    "licenseListVersion": "3.28"
   },
-  "name": "secure_storage-v25.06.00",
+  "name": "secure_storage-v26.12.00",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://nxp.com/spdx/1e52b618-e4fd-4b2e-b299-3e3c1db8f7a0",
+  "documentNamespace": "https://nxp.com/spdx/41b0a018-8027-4a7b-a99b-6838196afb1a",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-1e52b618-e4fd-4b2e-b299-3e3c1db8f7a0",
+      "SPDXID": "SPDXRef-package-41b0a018-8027-4a7b-a99b-6838196afb1a",
       "name": "secure_storage",
-      "versionInfo": "v25.06.00",
+      "versionInfo": "v26.12.00",
       "licenseConcluded": "(Apache-2.0)",
       "licenseDeclared": "(Apache-2.0)",
       "downloadLocation": "https://github.com/nxp-mcuxpresso/secure_storage",
@@ -25,25 +25,25 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-package-2cb171e8-7936-442c-9083-83aeff377840",
+      "SPDXID": "SPDXRef-package-ef92c5cf-e5c3-4266-ab4b-74a9e19277c4",
       "name": "Zephyr OS",
-      "versionInfo": "v0.24.7",
+      "versionInfo": "v4.0.0",
       "licenseConcluded": "Apache-2.0",
-      "licenseDeclared": "Apache-2.0",
+      "licenseDeclared": "NOASSERTION",
       "homepage": "https://www.zephyrproject.org/",
       "downloadLocation": "NOASSERTION",
       "originator": "Organization: zephyrproject-rtos",
       "supplier": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:github/zephyrproject-rtos/docker-image@v0.24.7",
-          "referenceType": "purl"
+          "referenceCategory": "OTHER",
+          "referenceLocator": "2937b1d3-b0ae-4444-8e16-dc724e6e7cdb",
+          "referenceType": "BlackDuck-ComponentOrigin"
         },
         {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "78cfabe6-f2c0-4e45-b239-d5187898668f",
-          "referenceType": "BlackDuck-ComponentOrigin"
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/zephyrproject-rtos/qemu@v4.0.0",
+          "referenceType": "purl"
         }
       ],
       "filesAnalyzed": false
@@ -53,12 +53,12 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-1e52b618-e4fd-4b2e-b299-3e3c1db8f7a0"
+      "relatedSpdxElement": "SPDXRef-package-41b0a018-8027-4a7b-a99b-6838196afb1a"
     },
     {
-      "spdxElementId": "SPDXRef-package-1e52b618-e4fd-4b2e-b299-3e3c1db8f7a0",
+      "spdxElementId": "SPDXRef-package-41b0a018-8027-4a7b-a99b-6838196afb1a",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-package-2cb171e8-7936-442c-9083-83aeff377840"
+      "relatedSpdxElement": "SPDXRef-package-ef92c5cf-e5c3-4266-ab4b-74a9e19277c4"
     }
   ]
 }
